@@ -1,0 +1,31 @@
+# Allow touch id for sudo so that it's not necessary to type your password.
+# This comes from the iTerm script to enable this (it prompts you whenever you type sudo).
+#
+# See also https://gist.github.com/windyinsc/26aaa8783c7734529998062a11d80b96
+# which credits https://sixcolors.com/post/2020/11/quick-tip-enable-touch-id-for-sudo/
+---
+- name: Ensure sudo_local is enabled
+  become: true
+  ansible.builtin.lineinfile:
+    path: /etc/pam.d/sudo
+    state: present
+    line: 'auth       include        sudo_local'
+
+  # TODO: Might want to copy sudo_local.template first if the file isn't there.
+- name: Remove commented line (if present)
+  become: true
+  ansible.builtin.lineinfile:
+    path: /etc/pam.d/sudo_local
+    state: absent
+    regexp: '#auth.*sufficient.*pam_tid.so'
+
+- name: Enable touch id for sudo
+  become: true
+  ansible.builtin.lineinfile:
+    path: /etc/pam.d/sudo_local
+    state: present
+    # Create the file if it doesn't yet exist
+    create: true
+    # Copied from sudo_local.template, without the leading '#'
+    line: 'auth       sufficient     pam_tid.so'
+
