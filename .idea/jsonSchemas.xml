@@ -3,6 +3,152 @@
   <component name="JsonSchemaMappingsProjectConfiguration">
     <state>
       <map>
+        <entry key="Ansible Argument Specs">
+          <value>
+            <SchemaInfo>
+              <option name="name" value="Ansible Argument Specs" />
+              <option name="relativePathToSchema" value="https://raw.githubusercontent.com/ansible/ansible-lint/main/src/ansiblelint/schemas/role-arg-spec.json" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="roles/aws_cli/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/aws_sam_cli/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/chrome/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/gnu_parallel/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/firefox/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/emacs/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/doppler/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/docker/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/discord/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/hashicorp_terraform/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/hashicorp_vault/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/iina/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/iterm2/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/iterm2_browser_plugin/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/launchd_load/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/launchd_unload/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/macports/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/mactex/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/minecraft/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/mozilla_vpn/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/ngrok/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/node/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/node_default_version/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/one_password/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/one_password_cli/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/picard/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/postman/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/proton_vpn/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/r_app/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/set_screenshot_location/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/skim/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/visualvm/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/vlc/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/xact/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/xquartz/meta/argument_specs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/zoom/meta/argument_specs.yml" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="Ansible Meta">
+          <value>
+            <SchemaInfo>
+              <option name="name" value="Ansible Meta" />
+              <option name="relativePathToSchema" value="https://raw.githubusercontent.com/ansible/ansible-lint/main/src/ansiblelint/schemas/meta.json" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="roles/cpanm/meta/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/gnu_parallel/meta/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/emacs/meta/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/macports/meta/main.yml" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
         <entry key="Ansible Requirements">
           <value>
             <SchemaInfo>
@@ -53,6 +199,150 @@
                   </Item>
                   <Item>
                     <option name="path" value="tasks/ssh_setup.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/enable_touchid_for_sudo/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/aws_cli/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/aws_sam_cli/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/chrome/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/cpanm/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/gnu_parallel/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/firefox/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/emacs/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/doppler/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/docker/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/discord/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/rosetta2/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/hashicorp_terraform/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/hashicorp_vault/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/iina/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/install_fonts_from_archive/handlers/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/install_fonts_from_archive/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/install_from_dmg/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/iterm2/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/iterm2_browser_plugin/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/launchd_load/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/launchd_unload/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/macos_version/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/macports/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/mactex/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/minecraft/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/mount_dmg/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/mozilla_vpn/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/ngrok/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/node/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/node_default_version/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/one_password/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/one_password_cli/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/picard/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/postman/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/proton_vpn/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/r_app/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/set_screenshot_location/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/settings/handlers/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/settings/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/skim/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/unmount_dmg/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/visualvm/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/vlc/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/xact/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/xcode_firstlaunch/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/xquartz/tasks/main.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="roles/zoom/tasks/main.yml" />
                   </Item>
                 </list>
               </option>
