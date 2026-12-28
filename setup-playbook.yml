@@ -95,6 +95,14 @@
       tags:
         - customize
 
+    - include_role:
+        name: enable_touchid_for_sudo
+        apply:
+          tags:
+            - customize
+      tags:
+        - customize
+
     - import_tasks: tasks/ssh_setup.yml
       tags:
         - dotfiles
