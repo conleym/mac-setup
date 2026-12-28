@@ -1,4 +1,4 @@
-# Install Skim, a pdf reader that plays nicely with TeX.
+# Install Skim, a PDF reader that plays nicely with TeX.
 #  https://skim-app.sourceforge.io/
 ---
 - name: Download and install Skim

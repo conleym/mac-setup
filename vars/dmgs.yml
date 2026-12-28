@@ -1,6 +1,6 @@
 ---
 dmgs_to_download_and_install:
-  - app_name: Jetbrains Toolbox
+  - app_name: JetBrains Toolbox
     dmg_url: https://data.services.jetbrains.com/products/download?platform=mac&code=TBA
 
   - app_name: Steam

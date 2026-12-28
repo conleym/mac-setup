@@ -1,6 +1,6 @@
 # Install ports needed by setup-playbook.
 ---
-# ansible's unarchive task requires gnu tar.
+# Ansible's unarchive task requires gnu tar.
 - name: Install gnutar
   macports:
     name: gnutar
