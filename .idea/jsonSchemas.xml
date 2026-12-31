@@ -375,6 +375,9 @@
                   <Item>
                     <option name="path" value="vars/ports.yml" />
                   </Item>
+                  <Item>
+                    <option name="path" value="vars/dmgs.yml" />
+                  </Item>
                 </list>
               </option>
             </SchemaInfo>
